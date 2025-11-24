@@ -1,0 +1,4 @@
+geometry_msgs/Point target          # Target point x ,y ,z
+---
+bool success                        # return True when success to select mode 
+float64[3] solution                 # joint configuration (q1,q2,q3)
