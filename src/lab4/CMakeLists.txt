@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.5)
-project(fun4)
+project(lab4)
 
 # Default to C99
 if(NOT CMAKE_C_STANDARD)
@@ -23,8 +23,7 @@ find_package(rclpy REQUIRED)                	# python (optional)
 find_package(std_msgs REQUIRED)            	# python (optional)
 find_package(sensor_msgs REQUIRED)         	# python (optional)
 find_package(geometry_msgs REQUIRED)       	# python (optional)
-find_package(sensor_msgs REQUIRED)             	# python (optional)
-find_package(fun4_interfaces REQUIRED)
+find_package(lab4_interfaces REQUIRED)
 ######################################################
 
 # Install Python Module
@@ -33,15 +32,16 @@ ament_python_install_package(${PROJECT_NAME})
 # Install Python executables
 install(PROGRAMS
   scripts/dummy_script.py
-  scripts/jointstate_script.py
   scripts/inverse_kine_node.py
   scripts/teleop.py
   scripts/auto.py
   scripts/scheduler.py
   scripts/end_effector.py
   scripts/random_pose.py
+  scripts/teleop_joy_keyboard.py
   DESTINATION lib/${PROJECT_NAME}
 )
+
 
 # Include Cpp "include" directory
 include_directories(include)
@@ -64,4 +64,5 @@ install(DIRECTORY
   meshes
   robot
   DESTINATION share/${PROJECT_NAME})
+
 ament_package()

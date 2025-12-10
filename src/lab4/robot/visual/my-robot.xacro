@@ -3,7 +3,7 @@
   <link name="link_0">
     <visual>
       <geometry>
-        <mesh filename="file:///$(find fun4)/meshes/link_0.stl"/>
+        <mesh filename="file:///$(find lab4)/meshes/link_0.stl"/>
       </geometry>
     </visual>
   </link>
@@ -11,7 +11,7 @@
   <link name="link_1">
     <visual>
       <geometry>
-        <mesh filename="file:///$(find fun4)/meshes/link_1.stl"/>
+        <mesh filename="file:///$(find lab4)/meshes/link_1.stl"/>
       </geometry>
     </visual>
   </link>
@@ -32,7 +32,7 @@
     <visual>
       <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/> 
       <geometry>
-        <mesh filename="file:///$(find fun4)/meshes/link_2.stl"/>
+        <mesh filename="file:///$(find lab4)/meshes/link_2.stl"/>
       </geometry>
     </visual>
   </link>
@@ -53,7 +53,7 @@
     <visual>
       <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/> 
       <geometry>
-        <mesh filename="file:///$(find fun4)/meshes/link_3.stl"/>
+        <mesh filename="file:///$(find lab4)/meshes/link_3.stl"/>
       </geometry>
     </visual>
   </link>
@@ -74,7 +74,7 @@
     <visual>
       <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/> 
       <geometry>
-        <mesh filename="file:///$(find fun4)/meshes/end_effector.stl"/>
+        <mesh filename="file:///$(find lab4)/meshes/end_effector.stl"/>
       </geometry>
     </visual>
   </link>

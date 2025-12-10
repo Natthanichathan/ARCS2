@@ -1,0 +1,3 @@
+std_msgs/Int16 mode         # Select Mode 
+---
+bool success                # return True when success to select mode 

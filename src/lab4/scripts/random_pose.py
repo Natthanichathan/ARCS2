@@ -4,7 +4,7 @@ import rclpy
 from rclpy.node import Node
 import numpy as np
 from geometry_msgs.msg import PoseStamped
-from fun4_interfaces.srv import Target  
+from lab4_interfaces.srv import Target  
 from math import pi, sqrt
 
 class RandomNode(Node):
@@ -69,7 +69,6 @@ class RandomNode(Node):
 
         except Exception as e:
             self.get_logger().error(f"Service call failed: {str(e)}")
-
 
 def main(args=None):
     rclpy.init(args=args)

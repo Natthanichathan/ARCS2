@@ -1,4 +1,4 @@
-#include "fun4/cpp_header.hpp"
+#include "lab4/cpp_header.hpp"
 
 #include <iostream>
 

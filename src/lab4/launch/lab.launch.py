@@ -23,7 +23,7 @@ import xacro
     
 def generate_launch_description():
     
-    pkg = get_package_share_directory('fun4')
+    pkg = get_package_share_directory('lab4')
     rviz_path = os.path.join(pkg,'config','display_mod.rviz')
     rviz = Node(
         package='rviz2',
@@ -43,32 +43,32 @@ def generate_launch_description():
     )
 
     random_pose = Node(
-        package='fun4',
+        package='lab4',
         executable='random_pose.py'
     )
     
     auto_node = Node(
-        package='fun4',
+        package='lab4',
         executable='auto.py'
     )
     
     scheduler_node = Node(
-        package='fun4',
+        package='lab4',
         executable='scheduler.py'
     )
     
     ike_node = Node(
-        package='fun4',
+        package='lab4',
         executable='inverse_kine_node.py'
     )
     
     end_effector_node = Node(
-        package='fun4',
+        package='lab4',
         executable='end_effector.py'
     )
     
     teleop_node = Node(
-        package='fun4',
+        package='lab4',
         executable='teleop.py'
     )
     launch_description = LaunchDescription()
