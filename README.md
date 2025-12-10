@@ -118,7 +118,7 @@ ros2 run lab4 {Node_name}
     - 'I', 'i' are for Y-Axis
     - 'O', 'o' are for Z-Axis
 ```bash
-ros2 run lab4 teleop_joy_keyboard
+ros2 run lab4 teleop_joy_keyboard.py
 ```
 
 - ### Set robot mode 

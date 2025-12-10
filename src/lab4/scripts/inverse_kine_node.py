@@ -50,6 +50,7 @@ class InverseKinematicsNode(Node):
                 q_sol = self.robot.ikine_LM(T_0e, mask=[1, 1, 1, 0, 0, 0])
                 self.q_sol = q_sol.q
                 response.success = True
+                response.solution = self.q_sol.tolist()
 
                 self.get_logger().info(f"Target is in workspace: {x}, {y}, {z}")
                 self.get_logger().info(f"Response: success={response.success}, joint angles={self.q_sol}")

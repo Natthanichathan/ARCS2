@@ -17,9 +17,9 @@ msg = """
 ---------------------------
 Teleop Jog Keyboard Control:
 ---------------------------
-u/U: Linear X (+/-)
-i/I: Linear Y (+/-)
-o/O: Linear Z (+/-)
+u/U: move X-Axis positive
+i/I: move Y-Axis positive
+o/O: move Z-Axis positive
 
 SPACE: Stop all movement
 CTRL-C: Exit
