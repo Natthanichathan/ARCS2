@@ -5,6 +5,7 @@ Lab4 is a project that integrated in field of ROS2 (Robotic Operate System) and 
 ## Table of Contents
 - [Project Overview](#project-overview)
 - [System Architecture](#system-archtecture)
+- [Requirements](#requirements)
 - [Installation and setup](#installation-and-setup)
 - [Usage](#usage)
 
@@ -80,12 +81,12 @@ git clone -b LAB4 https://github.com/Natthanichathan/ARCS2.git LAB4
 cd LAB4 && colcon build && . install/setup.bash
 ```
 
-### Step 5: (Optional) Add to .bashrc
+### Step 3: (Optional) Add to .bashrc
 ```bash
 echo "source ~/LAB4/install/setup.bash" >> ~/.bashrc && source ~/.bashrc
 ```
 
-### Step 6: Install and setup python package
+### Step 4: Install and setup python package
 ```bash
 pip3 install numpy==1.23.5
 pip3 install roboticstoolbox-python
@@ -96,6 +97,13 @@ pip3 install roboticstoolbox-python
 ```bash
 cd ~/LAB4
 . install/setup.bash
+```
+
+- ### Launch Lab4 project 
+  Firstly, it begin at inverse-kinematics mode you can change mode by following code
+
+```bash
+ros2 launch lab4 lab.launch.py 
 ```
 
 - ### Run seperately node
@@ -112,14 +120,6 @@ ros2 run lab4 {Node_name}
 ```bash
 ros2 run lab4 teleop_joy_keyboard
 ```
-
-- ### Launch Lab4 project 
-  Firstly, it begin at inverse-kinematics mode you can change mode by following code
-
-```bash
-ros2 launch lab4 lab.launch.py 
-```
-
 
 - ### Set robot mode 
   1: inverse kinematics, 2: teleop reference from base, 
@@ -143,3 +143,10 @@ ros2 service call /set_target lab4_interfaces/srv/Target "target:
 ```bash
 ros2 topic echo /singularity_check 
 ```
+
+- ### Topic echo
+```bash
+ros2 topic echo {/topic_name}
+```
+
+
